@@ -1,0 +1,5 @@
+side=float(input("enter the side of square:"))
+print("area of square:",side*side)
+a=float(input("enter the lenght of recangle:"))
+b=float(input("enter the breadth of recangle:"))
+print("area of recangle:",a*b)
